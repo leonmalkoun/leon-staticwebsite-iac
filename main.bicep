@@ -11,6 +11,11 @@ resource storageAccount 'Microsoft.Storage/storageAccounts@2022-09-01' = {
   location: location
   sku: { name: 'Standard_LRS' }
   kind: 'StorageV2'
+
+  tags: {
+    environment: 'dev'
+    project: 'static-website'
+  }
 }
 
 // 2. Hosting Plan
